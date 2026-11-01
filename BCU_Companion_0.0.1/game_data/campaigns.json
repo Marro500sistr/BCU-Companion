@@ -1,0 +1,14 @@
+{
+  "campaigns": [
+    {
+      "name": "Campaña 1",
+      "categories": [
+        "impractical_lie"
+      ]
+    },
+    {
+      "name": "Campaña 2",
+      "categories": []
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "000000/0": {
+    "name": "Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      200,
+      400,
+      700,
+      1100,
+      1600,
+      2200,
+      2900,
+      3700,
+      4600,
+      5600
+    ],
+    "start": true,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/1": {
+    "name": "Tank Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      400,
+      700,
+      1600,
+      2800,
+      4300,
+      6100,
+      8200,
+      10600,
+      13300,
+      16300
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/2": {
+    "name": "Axe Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      600,
+      900,
+      1800,
+      3000,
+      4500,
+      6300,
+      8400,
+      10800,
+      13500,
+      16500
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/3": {
+    "name": "Gross Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      700,
+      1300,
+      2200,
+      3400,
+      4900,
+      6700,
+      8800,
+      11200,
+      13900,
+      16900
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/4": {
+    "name": "Cow Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      800,
+      1500,
+      2400,
+      3600,
+      5100,
+      6900,
+      9000,
+      11400,
+      14100,
+      17100
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/5": {
+    "name": "Bird Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      900,
+      2000,
+      3200,
+      4800,
+      6800,
+      9200,
+      12000,
+      15200,
+      18800,
+      22800
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/6": {
+    "name": "Fish Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      1300,
+      2500,
+      4000,
+      6000,
+      8500,
+      11500,
+      15000,
+      19000,
+      23500,
+      28500
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/7": {
+    "name": "Lizard Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      1800,
+      3000,
+      4800,
+      7200,
+      10200,
+      13800,
+      18000,
+      22800,
+      28200,
+      34200
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/8": {
+    "name": "Titan Cat",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      2000,
+      3500,
+      6200,
+      9800,
+      14300,
+      19700,
+      26000,
+      33200,
+      41300,
+      50300
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  },
+  "000000/267": {
+    "name": "Cat 000000/267",
+    "max_level": 30,
+    "xp_base": 100,
+    "xp_curve": [
+      6250,
+      8200,
+      12400,
+      17800,
+      24800,
+      42400,
+      64500,
+      93000,
+      148000,
+      298000
+    ],
+    "start": false,
+    "evolutions": [
+      {
+        "from": 0,
+        "to": 1,
+        "min_level": 10,
+        "stage": "",
+        "require_all": false
+      }
+    ]
+  }
+}

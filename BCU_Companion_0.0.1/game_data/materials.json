@@ -1,0 +1,191 @@
+[
+  {
+    "id": "purple_actinidia",
+    "name": "Purple Catfruit",
+    "image": "Purple_actinidia.png",
+    "xp": 50000,
+    "cat_food": 0,
+    "bc_id": 35,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_purple",
+    "name": "Purple Catfruit Seed",
+    "image": "Seed_purple.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 30,
+    "fuse_to": "purple_actinidia"
+  },
+  {
+    "id": "red_actinidia",
+    "name": "Red Catfruit",
+    "image": "Red_actinidia.png",
+    "xp": 50000,
+    "cat_food": 0,
+    "bc_id": 36,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_red",
+    "name": "Red Catfruit Seed",
+    "image": "Seed_red.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 31,
+    "fuse_to": "red_actinidia"
+  },
+  {
+    "id": "blue_actinidia",
+    "name": "Blue Catfruit",
+    "image": "Blue_actinidia.png",
+    "xp": 50000,
+    "cat_food": 0,
+    "bc_id": 37,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_blue",
+    "name": "Blue Catfruit Seed",
+    "image": "Seed_blue.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 32,
+    "fuse_to": "blue_actinidia"
+  },
+  {
+    "id": "green_actinidia",
+    "name": "Green Catfruit",
+    "image": "Green_actinidia.png",
+    "xp": 50000,
+    "cat_food": 0,
+    "bc_id": 38,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_green",
+    "name": "Green Catfruit Seed",
+    "image": "Seed_green.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 33,
+    "fuse_to": "green_actinidia"
+  },
+  {
+    "id": "yellow_actinidia",
+    "name": "Yellow Catfruit",
+    "image": "Yellow_actinidia.png",
+    "xp": 50000,
+    "cat_food": 0,
+    "bc_id": 39,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_yellow",
+    "name": "Yellow Catfruit Seed",
+    "image": "Seed_yellow.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 34,
+    "fuse_to": "yellow_actinidia"
+  },
+  {
+    "id": "white_actinidia",
+    "name": "White Catfruit",
+    "image": "White_actinidia.png",
+    "xp": 0,
+    "cat_food": 0,
+    "bc_id": 0,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_white",
+    "name": "White Catfruit Seed",
+    "image": "Seed_white.png",
+    "xp": 0,
+    "cat_food": 0,
+    "bc_id": 0,
+    "fuse_to": "white_actinidia"
+  },
+  {
+    "id": "catfruit_epic",
+    "name": "Epic Catfruit",
+    "image": "Catfruit_icon.png",
+    "xp": 500000,
+    "cat_food": 0,
+    "bc_id": 40,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_epic",
+    "name": "Epic Catfruit Seed",
+    "image": "Epic_Catfruit_Seed.png",
+    "xp": 100000,
+    "cat_food": 0,
+    "bc_id": 43,
+    "fuse_to": "catfruit_epic"
+  },
+  {
+    "id": "catfruit_elder",
+    "name": "Elder Catfruit",
+    "image": "AncientFruit.png",
+    "xp": 500000,
+    "cat_food": 0,
+    "bc_id": 42,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_elder",
+    "name": "Elder Catfruit Seed",
+    "image": "Elder_CatFruit_Seed.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 41,
+    "fuse_to": "catfruit_elder"
+  },
+  {
+    "id": "catfruit_aku",
+    "name": "Aku Catfruit",
+    "image": "AkuFruit2.png",
+    "xp": 500000,
+    "cat_food": 0,
+    "bc_id": 161,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_aku",
+    "name": "Aku Catfruit Seed",
+    "image": "AkuSeed.png",
+    "xp": 5000,
+    "cat_food": 0,
+    "bc_id": 160,
+    "fuse_to": "catfruit_aku"
+  },
+  {
+    "id": "catfruit_gold",
+    "name": "Gold Catfruit",
+    "image": "GoldenFruit.png",
+    "xp": 1000000,
+    "cat_food": 0,
+    "bc_id": 44,
+    "fuse_to": ""
+  },
+  {
+    "id": "seed_gold",
+    "name": "Gold Catfruit Seed",
+    "image": "GoldSeed.png",
+    "xp": 3000000,
+    "cat_food": 0,
+    "bc_id": 164,
+    "fuse_to": "catfruit_gold"
+  },
+  {
+    "id": "item_171",
+    "name": "Item 171",
+    "image": "White_actinidia.png",
+    "xp": 0,
+    "cat_food": 0,
+    "bc_id": 171,
+    "fuse_to": ""
+  }
+]

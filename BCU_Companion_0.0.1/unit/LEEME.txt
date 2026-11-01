@@ -1,0 +1,13 @@
+Imagenes de unidades del BCU Companion
+
+Copia aqui las carpetas de tus unidades con la misma arquitectura que org/unit de BCU:
+  unit/000/f/uni000_f.png      <- icono 110x85 (el que se usa en las listas)
+  unit/000/c/uni000_c.png
+  unit/000/s/uni000_s.png
+  unit/001/f/uni001_f.png ...
+f = forma normal, c = evolucionada, s = true form, u = ultra (forma 0,1,2,3).
+
+Orden de busqueda dentro de cada forma: uniNNN_X.png, uniNNN_X00.png (128x128, se recorta), udiNNN_X.png, ediNNN_X.png.
+Si falta una forma se usa la anterior. El resto de archivos (maanim, mamodel, imgcut, csv) se ignoran.
+Packs propios: unit/<id_del_pack>/<NNN>/<f|c|s|u>/uni<NNN>_<f|c|s|u>.png
+Despues de copiar imagenes pulsa Progress > Reload images (o reinicia el Companion).

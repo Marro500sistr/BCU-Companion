@@ -1,0 +1,10 @@
+{
+  "campaigns": [
+    {
+      "name": "Campaña 1",
+      "categories": [
+        "category"
+      ]
+    }
+  ]
+}

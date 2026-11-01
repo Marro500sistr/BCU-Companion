@@ -1,0 +1,34 @@
+{
+  "player_name": "NyankoPlayer",
+  "rank": 1,
+  "inventory": {
+    "xp": 0,
+    "cat_food": 0
+  },
+  "energy": 100,
+  "max_energy": 100,
+  "energy_ts": 1793504651153,
+  "cats": [
+    {
+      "id": "000000/0",
+      "level": 1,
+      "form": 0
+    }
+  ],
+  "unlocked_units": [
+    "000000/0"
+  ],
+  "lineup": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "cleared_stages": []
+}

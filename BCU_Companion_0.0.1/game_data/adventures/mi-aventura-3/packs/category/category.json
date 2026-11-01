@@ -1,0 +1,68 @@
+{
+  "category_id": "category",
+  "name": "Category",
+  "subchapters": [
+    {
+      "subchapter_id": "subcap1",
+      "name": "SubCap1",
+      "background": "",
+      "levels": [
+        {
+          "stage_id": "stage0",
+          "stage_name": "Stage0",
+          "bcu_ref": "",
+          "energy": 10,
+          "map_x": 0.3,
+          "map_y": 0.5,
+          "unlock_conditions": {
+            "required_stage_cleared": "",
+            "required_user_rank": 0
+          },
+          "completion_rewards": {
+            "first_time_drops": [],
+            "repeatable_drops": []
+          }
+        },
+        {
+          "stage_id": "stage1",
+          "stage_name": "Stage1",
+          "bcu_ref": "",
+          "energy": 10,
+          "map_x": 0.6,
+          "map_y": 0.5,
+          "unlock_conditions": {
+            "required_stage_cleared": "",
+            "required_user_rank": 0
+          },
+          "completion_rewards": {
+            "first_time_drops": [],
+            "repeatable_drops": []
+          }
+        }
+      ]
+    },
+    {
+      "subchapter_id": "subcap2",
+      "name": "SubCap2",
+      "background": "",
+      "levels": [
+        {
+          "stage_id": "stage2",
+          "stage_name": "Stage2",
+          "bcu_ref": "",
+          "energy": 10,
+          "map_x": 0.5,
+          "map_y": 0.5,
+          "unlock_conditions": {
+            "required_stage_cleared": "",
+            "required_user_rank": 0
+          },
+          "completion_rewards": {
+            "first_time_drops": [],
+            "repeatable_drops": []
+          }
+        }
+      ]
+    }
+  ]
+}
